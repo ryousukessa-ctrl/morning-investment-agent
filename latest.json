@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 20:34:50",
+  "generated_at": "2026-12-12 20:51:29",
   "timezone": "Asia/Tokyo",
   "market_as_of": "各銘柄のprice_dateを参照",
   "market_source": "Yahoo Finance via yfinance（非公式・遅延の可能性あり）",
@@ -19,29 +19,29 @@
       "ticker": "^GSPC",
       "name": "S&P 500",
       "currency": "USD",
-      "close": 7046.5698,
-      "previous_close": 7258.0698,
-      "change_pct": -2.914,
-      "price_date": "2026-12-10",
+      "close": 7066.1699,
+      "previous_close": 7046.5698,
+      "change_pct": 0.278,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance via yfinance"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ総合",
       "currency": "USD",
-      "close": 23334.3398,
-      "previous_close": 24063.3809,
-      "change_pct": -3.03,
-      "price_date": "2026-12-10",
+      "close": 23587.9609,
+      "previous_close": 23334.3398,
+      "change_pct": 1.087,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance via yfinance"
     },
     {
       "ticker": "JPY=X",
       "name": "米ドル/円",
       "currency": "JPY",
-      "close": 161.244,
+      "close": 161.56,
       "previous_close": 161.094,
-      "change_pct": 0.093,
+      "change_pct": 0.289,
       "price_date": "2026-12-11",
       "source": "Yahoo Finance via yfinance"
     },
@@ -118,15 +118,21 @@
   ],
   "news": [
     {
-      "title": "タイミーが決算でストップ高！ トライアルHDは月次で大幅安…/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」12月11日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbVBtZndzZi1oMkg0N05CTDNILXdiZDR5b0VJaWNhWC1sNy13VEVwOEl3S1ktLUgtbUFDb2RMOFZ6VTljS2R3YmJTbDRnelV6N0EwUUh1VGMya0pZak1nLWlFMjZhX0pCenJCZFRaXzBHeE83ekg2V1pQSkxyanMxNFZCTEV6SVk?oc=5",
-      "published": "Fri, 11 Dec 2026 11:10:26 GMT",
+      "title": "ＣＹＢＥＲＤＹＮＥ(株)【7779】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UNWZvMVVfeDFaOGRJRVlpaFRydGxWbkQwSlVOTVpId0ZKeXVESGVIUlBqYmZxbDhZbFRpc3lRc3RWTXphRnN1Z2pjejdTdDMxUlE?oc=5",
+      "published": "Sat, 12 Dec 2026 07:08:35 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "S&P500見通し（12/11〜12/18）｜AI不安再燃で米3指数急落、7,000ポイント割れは年末株高への買い場となるか オラクル決算・米中会談に注目 2026年12月11日 - 外為どっとコム",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83VkU5cjFQNUZtRTdHUzg4aUQwUWpKRWZfN1JyUXV2X1pjMGtXRDM4V2RpQ0ptT0RfQWpGMzNHeERGNGYtUWFaeERVOWN0Q01vVW9vRDFRdGwzbEFGNFVRZ2pwVQ?oc=5",
-      "published": "Fri, 11 Dec 2026 03:16:13 GMT",
+      "title": "来週の日経平均見通し（12/14～12/18）｜2,000円超の下落！AI投資懸念と高金利が重荷、米PPI・日銀会合・オラクル決算に注目 2026年12月11日 - 外為どっとコム",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyMnRGdERyTVRHemV6VGdJUzdUelZiNmFjSlljOWJPUm9qTFFZQVpaMXNrVnA4b2Q4Y0ZicnJadVBJV0FwMDJua0c5RE5WcGNPVXVCenpvZFIxU2x0YUZQM3VTUQ?oc=5",
+      "published": "Fri, 11 Dec 2026 07:38:00 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
+      "title": "来週（12/14～18）の日経平均株価の予想レンジは、5万5500～5万9500円！ 12/18の日銀金融政策決定会合後の会見、米オラクルなどAI関連株の決算に注目 - ダイヤモンド・オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOWi1GY2hFSU5VbTZydnlKVmtzSG5ZYnpQX05OeVoydG5SWUY1QkZvLUxsd1ltZ2NieVFjZ1BOYjBZQ3l0OF9fN0FiYVVSbkFrZlVZ?oc=5",
+      "published": "Fri, 11 Dec 2026 11:15:00 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
@@ -136,21 +142,21 @@
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
-      "published": "Fri, 11 Dec 2026 09:19:14 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
       "title": "日本株、好決算で高まる底入れ機運 「非AI」への資金流入カギ - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HdzNBVWVadG5fcEpEU3UteVN1QWR1YklsYkZVam5XMW4xZWNWM3p4bm9kU19FS0NzLUtHTTFZSDBFYzFnUFpMZmpaVWV2QUpmaWRfNjZiWnBKTTBRRWtOeFlVckJQYVMxUTJKMQ?oc=5",
       "published": "Mon, 03 Aug 2026 07:00:00 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "【日本株・動画解説】第2四半期決算発表で、株価も業績も強い銘柄を狙え！～ダブルシグナルEAR戦略～ - マネクリ",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmUDJ0Y0dQbmlZSkV1RHVMREo5blNIMFRBYXBwZ1VYWmpScXJWbFgwOHhCNFh0b1YtaEpzUGRsMmRYZ0s4aUdtb2Y5aW1pQ3ZiQlZzY9IBV0FVX3lxTFBTdGFyZFhNamplaDExN3dkQzBiNkJ4UXM4RkhBOENvREI0YlBnWUZqV195TzJuVE9XNzBaRkVzdE5FZm9DZDBuMlhkSUdRZURjN2EzaHpENA?oc=5",
-      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
+      "published": "Sat, 12 Dec 2026 09:28:53 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
+      "title": "2026年に「値動きの目立った高配当銘柄5選」…株式市場の振り返りと年間株価上昇ランキング - トウシル",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WeVBsOC1FU0pJQTVBTXgwZ2t2dlVibjVnaDU1aTBCSnZQMVRZdm01bUo0bDhSV2c3ZGVpMEU4bHN4SUx1NnNlOEtteUMwSW54MmIzWlhjbE12dw?oc=5",
+      "published": "Wed, 09 Dec 2026 08:30:00 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
@@ -166,9 +172,9 @@
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "来週の日経平均見通し（11/2～11/6）｜AI関連株の下落は続くのか？AMD決算・米雇用統計に注目 2026年10月30日 - 外為どっとコム",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CaDRrMGRDWWQzcVB5bVlrSWVEN29LbDhVNjY2OWlBZEFZcXdyd1JtYzVrRml0THRkc0hsN2RqVm9FWjhHSmx0OFg1WTVJc1dlM29oa3g0bDRUT25oYi1FanNPZw?oc=5",
-      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "title": "S&P500見通し（12/11〜12/18）｜AI不安再燃で米3指数急落、7,000ポイント割れは年末株高への買い場となるか オラクル決算・米中会談に注目 2026年12月11日 - 外為どっとコム",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83VkU5cjFQNUZtRTdHUzg4aUQwUWpKRWZfN1JyUXV2X1pjMGtXRDM4V2RpQ0ptT0RfQWpGMzNHeERGNGYtUWFaeERVOWN0Q01vVW9vRDFRdGwzbEFGNFVRZ2pwVQ?oc=5",
+      "published": "Fri, 11 Dec 2026 03:16:13 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
@@ -178,15 +184,9 @@
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "日本株の転換点は10月末から11月上旬か ハイテク決算・日米MPM・米中間選挙がカタリスト 野村證券ストラテジストが解説 - 野村證券",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83LTJRUHM1TzAzT3VVNEp0MGFwRV9oTVR0bkpyV2RUNHBJMGJoMmcxRDdjNGxGOVlKaDJqRFVwVHV2R1JQS3c2RWNNMTdNamhKYzVXTmhjTzNiZkN4MXlF?oc=5",
-      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
-      "title": "エンタメが強い！ コナミGとラウンドワン高値、ANYCOLOR好決算/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」12月10日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TQ2luWHA4Ymw2Sks1b3RGMEgteUNLb0hUSWNQMmg2NUhtMzR4OEttX25hZGdpbmtHY0hqYkZmMk4xT1RBWTU5b1FKMmFmeXBWTzktNlcwdExRSDNKOUo3ZmJCd19Ed2xEcHZLaGVLUEgwdFJMYUxYR21sc1ZpYTQ?oc=5",
-      "published": "Thu, 10 Dec 2026 11:10:24 GMT",
+      "title": "タイミーが決算でストップ高！ トライアルHDは月次で大幅安…/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」12月11日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbVBtZndzZi1oMkg0N05CTDNILXdiZDR5b0VJaWNhWC1sNy13VEVwOEl3S1ktLUgtbUFDb2RMOFZ6VTljS2R3YmJTbDRnelV6N0EwUUh1VGMya0pZak1nLWlFMjZhX0pCenJCZFRaXzBHeE83ekg2V1pQSkxyanMxNFZCTEV6SVk?oc=5",
+      "published": "Fri, 11 Dec 2026 11:10:26 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
@@ -196,15 +196,15 @@
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "日経平均は底打ち？好決算銘柄をスクリーニング - SBI証券",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01U2JmUHRFbHJuNFI0RkZQT2x6WGFkazB2M1FlbXpUVXdXUWxlemtJZ010TTZUczZEWFJGckRmbXl3WE9LNU9wNkFSM2tCNGtMNkxreVd3RWNXR19VcWQ2WmZQazRaYVp3azJvYWVOWGJFa3dZY3dVLUxxX3lsMlU?oc=5",
-      "published": "Fri, 31 Jul 2026 07:00:00 GMT",
+      "title": "来週の日経平均見通し（11/2～11/6）｜AI関連株の下落は続くのか？AMD決算・米雇用統計に注目 2026年10月30日 - 外為どっとコム",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CaDRrMGRDWWQzcVB5bVlrSWVEN29LbDhVNjY2OWlBZEFZcXdyd1JtYzVrRml0THRkc0hsN2RqVm9FWjhHSmx0OFg1WTVJc1dlM29oa3g0bDRUT25oYi1FanNPZw?oc=5",
+      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "日経平均、年末に7万5000円 中間決算で自社株買いに期待 - 日経ヴェリタス - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZQlN1bFVidlk0UDdJbmZfQndxQkpJVVdLU1RxNDJSUTFsM1lrVGV6QnpiV2VWNTVpeEVmX2hrOVJyemkwT05CRmlnemptR2twZXo5MjhXNTB3b0NMcGNTRGhzUS1vTHBsejY3aENEWDJRM2dfd1dpMC1PTlpVZw?oc=5",
-      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "title": "日経平均は底打ち？好決算銘柄をスクリーニング - SBI証券",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01U2JmUHRFbHJuNFI0RkZQT2x6WGFkazB2M1FlbXpUVXdXUWxlemtJZ010TTZUczZEWFJGckRmbXl3WE9LNU9wNkFSM2tCNGtMNkxreVd3RWNXR19VcWQ2WmZQazRaYVp3azJvYWVOWGJFa3dZY3dVLUxxX3lsMlU?oc=5",
+      "published": "Fri, 31 Jul 2026 07:00:00 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     }
   ],
