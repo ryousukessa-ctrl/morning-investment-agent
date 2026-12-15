@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 18:59:35",
+  "generated_at": "2026-12-16 01:01:59",
   "timezone": "Asia/Tokyo",
   "market_as_of": "各銘柄のprice_dateを参照",
   "market_source": "Yahoo Finance via yfinance（非公式・遅延の可能性あり）",
@@ -19,30 +19,30 @@
       "ticker": "^GSPC",
       "name": "S&P 500",
       "currency": "USD",
-      "close": 7066.1699,
-      "previous_close": 7046.5698,
-      "change_pct": 0.278,
-      "price_date": "2026-12-11",
+      "close": 6948.4399,
+      "previous_close": 6984.5801,
+      "change_pct": -0.517,
+      "price_date": "2026-12-15",
       "source": "Yahoo Finance via yfinance"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ総合",
       "currency": "USD",
-      "close": 23587.9609,
-      "previous_close": 23334.3398,
-      "change_pct": 1.087,
-      "price_date": "2026-12-11",
+      "close": 23294.7578,
+      "previous_close": 23308.75,
+      "change_pct": -0.06,
+      "price_date": "2026-12-15",
       "source": "Yahoo Finance via yfinance"
     },
     {
       "ticker": "JPY=X",
       "name": "米ドル/円",
       "currency": "JPY",
-      "close": 161.882,
-      "previous_close": 161.56,
-      "change_pct": 0.199,
-      "price_date": "2026-12-14",
+      "close": 161.944,
+      "previous_close": 161.41,
+      "change_pct": 0.331,
+      "price_date": "2026-12-15",
       "source": "Yahoo Finance via yfinance"
     },
     {
@@ -118,21 +118,15 @@
   ],
   "news": [
     {
-      "title": "ＩＮＰＥＸ[1605]の株価・株主優待など。 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZmhBN3p2cW9CSVgtVmJHOHdOMGlFbkZEeUdDWndBYzVPeThZNzYwbjdTTHg0aHo5RlpFeG45bDJKMTI2bVVqZGJ6eWlQYWlXaGlHWXpnQXp6UQ?oc=5",
-      "published": "Mon, 14 Dec 2026 06:47:54 GMT",
+      "title": "日経平均、米テック株安が重荷 オラクル決算は支え（先読み株式相場） - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOMXdFbHJydnpoZ3luRjlWSk5TdDB4Y3k4Q1lWcU9ENnRJdlVZanBsbU5ZQ184TkNpQm5IN0NQTVRFNDdFdF81UDVpeU5MOHN6TVNxQnBUc1FyQWEwZWtYWml3TWJ2WHRqLVZEZQ?oc=5",
+      "published": "Mon, 14 Dec 2026 22:30:00 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "2026年末の日本株見通しを日経平均株価60,000円に上方修正 総選挙結果と決算を反映 野村證券ストラテジストが解説 - 野村證券",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oSWU3ZUtYb2J2YW9yMmlwdDNBbFh2RG1jUldFU0FiSW9EYmhxZEdQeGxFS3gwTDZIWFo4THEzSnpRZVZpWlk1ZlpEN21HNFRuMXRubkhGYjJqYzhka0lv?oc=5",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
-      "title": "(株)東京衡機【7719】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yX0kyZVFxaXpPeUlpWnZ1UXVZcEh5NGROWFRLYXlZNUhzRVo5Y1BVYWpzMTBZcWN4dVlkMXFzd1ZmUE84Ym9MWDRRQ0lrbkw5QXc?oc=5",
-      "published": "Mon, 14 Dec 2026 07:05:03 GMT",
+      "title": "東宝が新高値！ 神戸物産は増配＆中計、ふるさと納税関連は急落/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」12月15日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oN1loN1YwQkFCd1NjdlE5UkxoUHFjRHNmdGFSRkw4WU9SeFdTWUw0ZjFjZUJpTjBhMElyamMyb29EMmtNdmUzOFJvek1qbTJEc2x5MWJIdnZDX2p5NE83NlF3Vl90RUV1c0FyeDVtNFZzaTlWTGhaWkQtdkZBVUk?oc=5",
+      "published": "Tue, 15 Dec 2026 11:10:26 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
@@ -142,21 +136,15 @@
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "日経平均の今週の予想レンジは5万7000円-6万1000円 - マネクリ",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5taF9HQ1hvRE84RmZhWnlxNzlrRTVaR3R2bnFON3JleUI2Yms5SVEtTFNDYlRwYzlKZXN3allST1Q5ODE0U2JjLW9xcUw3Qjl5a0F3LdIBV0FVX3lxTE1XTkZJekI5TU1zM21MQ3hVWXZzYVdEaE9lXzBrenhOMUVVNVUzOVlCS2RrM0lMUndMWEt5aUE5czdGT0Vtb1BGRi1SUGx4RmRvTTFKYnVKMA?oc=5",
-      "published": "Mon, 14 Dec 2026 00:48:00 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
-      "title": "日経平均7万円台回復にらむ 2027年の証券各社予想、非AIで利益成長 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQmROSHVNQ0JJdGpnNmNBLTg2M0hqNGxFbnBlNnlaOXZaRlNjNnNMTWpPVnJEOXRjMUQ2X2ZCXzBjTFpSQi1WWTlIbjlMU09HUVd3RlJIQXlUOEZ2bWQ5MXoxRGxGbTdUTDdZUg?oc=5",
-      "published": "Sun, 13 Dec 2026 20:00:00 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
-      "title": "日本株の転換点は10月末から11月上旬か ハイテク決算・日米MPM・米中間選挙がカタリスト 野村證券ストラテジストが解説 - 野村證券",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83LTJRUHM1TzAzT3VVNEp0MGFwRV9oTVR0bkpyV2RUNHBJMGJoMmcxRDdjNGxGOVlKaDJqRFVwVHV2R1JQS3c2RWNNMTdNamhKYzVXTmhjTzNiZkN4MXlF?oc=5",
+      "title": "2026年度1Q決算の超速報 全体の3分の2が増益も、株価は悪材料へのネガティブ反応が目立つ 野村證券ストラテジストが解説 - 野村證券",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yUGdHeTlkVzZ2c3M4R1BwTzI5WTh4TVJ0SEk1RERMWVdNTW1yWDI2QnhET2tyQ0U5YkhqT2M0b1hJRlFqT1d0R3NaQlJDeF9XVVNvT1JkaFpFdVhQYm5r?oc=5",
       "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
+      "title": "iシェアーズ・コア 日経225ETF【1329】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vRGMwQnZsNlNWUzE2ekJRSno5eWFGdUh6cGtDeVktWWNiSUNtSjFYWDd4YkNIc3EyRzJhYjY3U3ZXeW8yWkpqY0ROZFdRU05aQnc?oc=5",
+      "published": "Tue, 15 Dec 2026 12:37:05 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
@@ -166,39 +154,51 @@
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
-      "published": "Mon, 14 Dec 2026 03:57:18 GMT",
+      "title": "【日本株・動画解説】第2四半期決算発表で、株価も業績も強い銘柄を狙え！～ダブルシグナルEAR戦略～ - マネクリ",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmUDJ0Y0dQbmlZSkV1RHVMREo5blNIMFRBYXBwZ1VYWmpScXJWbFgwOHhCNFh0b1YtaEpzUGRsMmRYZ0s4aUdtb2Y5aW1pQ3ZiQlZzY9IBV0FVX3lxTFBTdGFyZFhNamplaDExN3dkQzBiNkJ4UXM4RkhBOENvREI0YlBnWUZqV195TzJuVE9XNzBaRkVzdE5FZm9DZDBuMlhkSUdRZURjN2EzaHpENA?oc=5",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "来週(12/7～12/11)の日経平均株価の予想レンジは､5万8000～6万3000円！ 米国のインフレ再加速に要警戒も、AI･半導体株の押し目買いの好機を見逃すな！ - ダイヤモンド・オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlUHZaYlRoamdDc2pIeVJoM2RFbXAxN09HUGY5eFRkMmg3am95YjVVMmc2Z2o2RXd0ZUVJc0lMTWdXQlNkb2N3UFFCNGhPY0NWWWVN?oc=5",
-      "published": "Fri, 04 Dec 2026 23:04:04 GMT",
+      "title": "来週の日経平均見通し（11/2～11/6）｜AI関連株の下落は続くのか？AMD決算・米雇用統計に注目 2026年10月30日 - 外為どっとコム",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CaDRrMGRDWWQzcVB5bVlrSWVEN29LbDhVNjY2OWlBZEFZcXdyd1JtYzVrRml0THRkc0hsN2RqVm9FWjhHSmx0OFg1WTVJc1dlM29oa3g0bDRUT25oYi1FanNPZw?oc=5",
+      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
+      "title": "10-12月期決算も好予想、日銀短観から読み解く日本株再浮上の可能性（窪田真之） - トウシル",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsTElNTnd4X0pzRU5FcnlwYlVLRHZfX0Vic0ZkWHktVmNabFUwdkU4ZmJIeUNlbWFweW9WX2JCa3F4WVZUUEQ0UGJmLU1mWTliNWFmTExHVUN0QQ?oc=5",
+      "published": "Mon, 14 Dec 2026 23:00:00 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
+      "title": "日経平均、27年末に7万3000円 利上げ加速で銀行株に注目 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84LXBLTmxmWDRoalBFbnF2RnFaVWFjck5BZUJMSGhrLWxhVVhNX0lQZjk3ZmExYkJHY2JQTnQtQ1RQRmFwNms5X2hmZVFMSE9HSXhjUV9ZV3I4X1ZubWgtblczajJpZXRmNGhoSzAzZzN1dHBudXpEZmc5YXh2UQ?oc=5",
+      "published": "Sun, 06 Dec 2026 20:00:00 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
+      "title": "日本株の転換点は10月末から11月上旬か ハイテク決算・日米MPM・米中間選挙がカタリスト 野村證券ストラテジストが解説 - 野村證券",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83LTJRUHM1TzAzT3VVNEp0MGFwRV9oTVR0bkpyV2RUNHBJMGJoMmcxRDdjNGxGOVlKaDJqRFVwVHV2R1JQS3c2RWNNMTdNamhKYzVXTmhjTzNiZkN4MXlF?oc=5",
+      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
+      "title": "日経平均は底打ち？好決算銘柄をスクリーニング - SBI証券",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01U2JmUHRFbHJuNFI0RkZQT2x6WGFkazB2M1FlbXpUVXdXUWxlemtJZ010TTZUczZEWFJGckRmbXl3WE9LNU9wNkFSM2tCNGtMNkxreVd3RWNXR19VcWQ2WmZQazRaYVp3azJvYWVOWGJFa3dZY3dVLUxxX3lsMlU?oc=5",
+      "published": "Fri, 31 Jul 2026 07:00:00 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
+      "title": "原油安でANAとJAL年初来高値！ エイチ・アイ・エスは決算で下落/日経平均反発【今日の注目株＆日本株市場見通し】「デイリーZAi」12月14日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHaUw4TlZMdHhTdXNETldqN0R3YWh5TW1UM0I1WWNES0FuMHBvODRmWTRHTnByZkVsUFNpSXVkemhkVTFxaUdOdmxzTFljclMxcl9jOE5YWHRVSDhtM3lfMzY5SDdMVHYtNlJ5c0RyVjQyRjhEdUkzREJ5eHY0WHc?oc=5",
+      "published": "Mon, 14 Dec 2026 11:10:26 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
       "title": "2027年の日経平均、年末に6万5,000～7万4,000円へ上昇すると予想する理由（窪田真之） - トウシル",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YODZIVjFTMHJCMm55NDJhcUZqd0daekZKVHlHdm93c0VpQmdoSlRvWEUwblRsNmJYMFBGVWF2Qm9pVFd0azdPMThac2JVdC1XdVcyYkhJcW1PUQ?oc=5",
       "published": "Sun, 13 Dec 2026 23:00:00 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
-      "title": "株価の底打ち、わかった頃には手遅れか 10月後半を境に上昇に転じる可能性 野村證券ストラテジストが解説 - 野村證券",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZRW1PSWwxd0ZGbnJnZWRMbXk5TVRiOHRuSl9NZXhjaFFGS01UWkctMHhUbzF5TW9vU1ZJUmVrdkgzOTl3SFp4V3N1NlZBdDRwX2pocGJ3bUI2MF9HRFlN?oc=5",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
-      "title": "日本株、好決算で高まる底入れ機運 「非AI」への資金流入カギ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HdzNBVWVadG5fcEpEU3UteVN1QWR1YklsYkZVam5XMW4xZWNWM3p4bm9kU19FS0NzLUtHTTFZSDBFYzFnUFpMZmpaVWV2QUpmaWRfNjZiWnBKTTBRRWtOeFlVckJQYVMxUTJKMQ?oc=5",
-      "published": "Mon, 03 Aug 2026 07:00:00 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
-      "title": "日本株さらなる上昇の余地はあるのか？ 5つのチェックポイントと年後半以降の見通し 野村證券・池田雄之輔 - 野村證券",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaM0h6RHBuWjVHR1JrVzRuZWQ2bTZITnpRLVlyTTc1X3I4R0luN0laaWtrY09MczBjZjRqRFgtREM3dmdYVEdZMjVvN2xCOG9vS0xhcEwydFNLQnAzd1hF?oc=5",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
