@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 10:18:07",
+  "generated_at": "2026-12-20 09:58:30",
   "timezone": "Asia/Tokyo",
   "market_as_of": "各銘柄のprice_dateを参照",
   "market_source": "Yahoo Finance via yfinance（非公式・遅延の可能性あり）",
@@ -9,10 +9,10 @@
       "ticker": "^N225",
       "name": "日経平均",
       "currency": "JPY",
-      "close": 59765.9609,
-      "previous_close": 58033.1094,
-      "change_pct": 2.986,
-      "price_date": "2026-12-17",
+      "close": 60482.3516,
+      "previous_close": 59765.9609,
+      "change_pct": 1.199,
+      "price_date": "2026-12-18",
       "source": "Yahoo Finance via yfinance"
     },
     {
@@ -118,21 +118,9 @@
   ],
   "news": [
     {
-      "title": "来週の日経平均見通し（12/21～12/25）｜6万1,000円を突破できるか？AI・半導体株の動向と米PCEに注目 2026年12月18日 - 外為どっとコム",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YbU8tZHNGVDFUN1A4QTRRUmRsR3gwamxwa2xVbC1KSHYtSFNJODdrNzNqSGdHMzViODNuVVVEM1RseW8wMHl0dmZ1eWJNOFZmc0VVeWpweFZOS2RFN3VYMzMyWQ?oc=5",
-      "published": "Fri, 18 Dec 2026 08:07:41 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
-      "title": "(株)オリエンタルランド【4661】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xWGN1NUNqZGh3QmEwME9UM3dMUUhFM0pwVXpiYXprUXVrYy1VckpyOVZ3NlpLWWt5a2pBWjJmQlVKZkNIOFFYM2Y0d1F1LU1KVnc?oc=5",
-      "published": "Fri, 18 Dec 2026 23:17:42 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
-      "title": "【日本株・相場展望】2027年は年後半に日経平均株価7万5000円程度を想定、米長期金利や企業業績動向に関心 - マネクリ",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90M2ZaRi14QlJyQ3hIM3FpUk53ZE5BcFVrZER3M2VPT0tDREVMaDJUUTdRejdGaXFKaEpwNEVrTWVTWVd2cjFERksxeVN3LUlmMDIyc9IBV0FVX3lxTE94dmhXV1JBOTRNRWVTWFhpZm1veHBaV1dMVFR1bXNSRHdMYTUzRXhIckVkU1Y3NUlnUmdBUWljLWpoREtDeTlvaVNZLWJfVnMxQWMyY2tmTQ?oc=5",
-      "published": "Thu, 17 Dec 2026 06:15:00 GMT",
+      "title": "来週（12/21～25）の日経平均株価の予想レンジは、5万8000～6万3000円！ クリスマス休暇で売買高が減る中、内需関連株や出遅れ感の強い銘柄などに注目 - ダイヤモンド・オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02N2Y0eC04MFZGaXhGWkFXQWVpOXZ4ekhLT294Skg3aEpQNVVIMzRVckRxam1EY3N3cFV2cThyNGlkYnhqLWhPX29oNHNjMEE4cEg4?oc=5",
+      "published": "Sat, 19 Dec 2026 22:08:34 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
@@ -142,15 +130,27 @@
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
+      "title": "【日本株・相場展望】2027年は年後半に日経平均株価7万5000円程度を想定、米長期金利や企業業績動向に関心 - マネクリ",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90M2ZaRi14QlJyQ3hIM3FpUk53ZE5BcFVrZER3M2VPT0tDREVMaDJUUTdRejdGaXFKaEpwNEVrTWVTWVd2cjFERksxeVN3LUlmMDIyc9IBV0FVX3lxTE94dmhXV1JBOTRNRWVTWFhpZm1veHBaV1dMVFR1bXNSRHdMYTUzRXhIckVkU1Y3NUlnUmdBUWljLWpoREtDeTlvaVNZLWJfVnMxQWMyY2tmTQ?oc=5",
+      "published": "Thu, 17 Dec 2026 06:15:00 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
+      "title": "来週の日経平均見通し（12/21～12/25）｜6万1,000円を突破できるか？AI・半導体株の動向と米PCEに注目 2026年12月18日 - 外為どっとコム",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YbU8tZHNGVDFUN1A4QTRRUmRsR3gwamxwa2xVbC1KSHYtSFNJODdrNzNqSGdHMzViODNuVVVEM1RseW8wMHl0dmZ1eWJNOFZmc0VVeWpweFZOS2RFN3VYMzMyWQ?oc=5",
+      "published": "Fri, 18 Dec 2026 08:07:41 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
       "title": "2027年の日本株は｢未尻上がり｣？ 好業績＆好還元の内需･大型株に期待､AI･半導体関連で注目の相場テーマ - 東洋経済オンライン",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FdThPWUJoMDhmX1dhOHg4NElrbjF6WXR4SWtLd3BSNXVCNW5xR0pFdDktaUNvYm8zYTRDcGdxT0tjWXJTb3Q0Ui00Y1hma1l5a012RHBfc2lNSzV5cHpr?oc=5",
       "published": "Fri, 18 Dec 2026 21:00:00 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "決算:トレンドマイクロ、「お膝元」の日本市場で成長足踏み 株価は急反落 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6bUxPMzE2VkdJQi1XQ2NYLUczeHc4TnBlTEpHZXdJelhoblhXcmhsUjZDMk10bEdVVHNUWmU3VE10U0dnUkVOOC1PWHBTTUpZSExlRUZmdlZqOG5haWdLelN0T0VLblByNzN1bg?oc=5",
-      "published": "Wed, 16 Dec 2026 19:00:00 GMT",
+      "title": "三井物産が自社株買い拡大！ ルネサスは米アラスを買収へ/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月18日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oVklkUjBmNy1vWGg2cS01Ry03M3hzSTNveHVkWU1IY05URFRTR2JYZHRFeWRfMG1McV9XMTJlR0Y2czdIV3NGc2RtbkR3bVFVbDdUakJtYnUtR3pycEpVYl81S0FVZHBXbzBKNTdpMW1OWXBnTjhhN3BMMkFHeTA?oc=5",
+      "published": "Fri, 18 Dec 2026 11:10:27 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
@@ -160,9 +160,15 @@
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "三井物産が自社株買い拡大！ ルネサスは米アラスを買収へ/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月18日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oVklkUjBmNy1vWGg2cS01Ry03M3hzSTNveHVkWU1IY05URFRTR2JYZHRFeWRfMG1McV9XMTJlR0Y2czdIV3NGc2RtbkR3bVFVbDdUakJtYnUtR3pycEpVYl81S0FVZHBXbzBKNTdpMW1OWXBnTjhhN3BMMkFHeTA?oc=5",
-      "published": "Fri, 18 Dec 2026 11:10:27 GMT",
+      "title": "キオクシア株、売り先行 決算発表の米マイクロン株が時間外で大幅安 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ybldGMjlsY0w3MlFYMTR0Mk90bUVRQWtuWC1JVVp5cm5UQTRIQTRPa2JiSWZKRHVub3ptbU9za01CVmVtRWlvbWJ0NTUwcURwUXpJYXRNM2RjMmhWV2Z5RkRJVjlUVWR3cEZnRw?oc=5",
+      "published": "Fri, 18 Dec 2026 01:22:17 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
+      "title": "来週（12/14～18）の日経平均株価の予想レンジは、5万5500～5万9500円！ 12/18の日銀金融政策決定会合後の会見、米オラクルなどAI関連株の決算に注目 - ダイヤモンド・オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOWi1GY2hFSU5VbTZydnlKVmtzSG5ZYnpQX05OeVoydG5SWUY1QkZvLUxsd1ltZ2NieVFjZ1BOYjBZQ3l0OF9fN0FiYVVSbkFrZlVZ?oc=5",
+      "published": "Fri, 11 Dec 2026 11:16:58 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
@@ -181,12 +187,6 @@
       "title": "日経平均が一時6万円！好業績・株価上昇期待の11銘柄 - SBI証券",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WdkR6MWUtZldIUHF4VFdRdHB5NE5zT1l4Nk5uVFVpSk5keTFiVkNXN1NjVV96TmlBcF9BU0tmakk3YW9IcDk4SjZjaldXMWVxTGl1WUtKTkpzSTRpWU9CTnlUdFpLVzJ2eVlXSzRUZnNzd2VkNEktdVVtTENwTG8?oc=5",
       "published": "Fri, 24 Apr 2026 07:00:00 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
-      "title": "キオクシア株、売り先行 決算発表の米マイクロン株が時間外で大幅安 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ybldGMjlsY0w3MlFYMTR0Mk90bUVRQWtuWC1JVVp5cm5UQTRIQTRPa2JiSWZKRHVub3ptbU9za01CVmVtRWlvbWJ0NTUwcURwUXpJYXRNM2RjMmhWV2Z5RkRJVjlUVWR3cEZnRw?oc=5",
-      "published": "Fri, 18 Dec 2026 01:22:17 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
