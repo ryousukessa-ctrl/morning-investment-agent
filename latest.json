@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 11:43:16",
+  "generated_at": "2027-01-01 11:44:53",
   "timezone": "Asia/Tokyo",
   "market_as_of": "各銘柄のprice_dateを参照",
   "market_source": "Yahoo Finance via yfinance（非公式・遅延の可能性あり）",
@@ -19,29 +19,29 @@
       "ticker": "^GSPC",
       "name": "S&P 500",
       "currency": "USD",
-      "close": 7331.4399,
-      "previous_close": 7393.3999,
-      "change_pct": -0.838,
-      "price_date": "2026-12-30",
+      "close": 7265.6099,
+      "previous_close": 7331.4399,
+      "change_pct": -0.898,
+      "price_date": "2026-12-31",
       "source": "Yahoo Finance via yfinance"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ総合",
       "currency": "USD",
-      "close": 24729.8184,
-      "previous_close": 24936.3301,
-      "change_pct": -0.828,
-      "price_date": "2026-12-30",
+      "close": 24493.168,
+      "previous_close": 24729.8203,
+      "change_pct": -0.957,
+      "price_date": "2026-12-31",
       "source": "Yahoo Finance via yfinance"
     },
     {
       "ticker": "JPY=X",
       "name": "米ドル/円",
       "currency": "JPY",
-      "close": 162.368,
+      "close": 162.427,
       "previous_close": 162.736,
-      "change_pct": -0.226,
+      "change_pct": -0.19,
       "price_date": "2026-12-31",
       "source": "Yahoo Finance via yfinance"
     },
@@ -118,9 +118,9 @@
   ],
   "news": [
     {
-      "title": "日立製作所株が10カ月ぶり上場来高値 業績拡大期待で見直し買い - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jM3RGRzBuX2p1M0VxdS13SDlxQWFDN2l6MF9kSW03NjBjbXgtSXJERFM5eHd6Sks0bGMyS24zMXVEREw5X2pCbmpaRkpBNjExczlFcTE2RmtTbm5BTzdSTVR3RF8yQkdFYU03Qg?oc=5",
-      "published": "Wed, 30 Dec 2026 05:39:58 GMT",
+      "title": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTVdGYnJ5ODVKaDNrejV1SDZwYWdia294LUh2dXdpcmJ3LVowelhyNEdTSGJtaGpnWU5vSlN6aXVweHFhTVNFd0lzb2hUOHpjT19VMzJUeDB6cjhoamRWemx1ZlFqQWhuNFJoSg?oc=5",
+      "published": "Thu, 31 Dec 2026 17:00:00 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
@@ -130,15 +130,15 @@
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
-      "title": "来週（12/21～25）の日経平均株価の予想レンジは、5万8000～6万3000円！ クリスマス休暇で売買高が減る中、内需関連株や出遅れ感の強い銘柄などに注目 - ダイヤモンド・オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02N2Y0eC04MFZGaXhGWkFXQWVpOXZ4ekhLT294Skg3aEpQNVVIMzRVckRxam1EY3N3cFV2cThyNGlkYnhqLWhPX29oNHNjMEE4cEg4?oc=5",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "source": "Google News RSS（記事の配信元はリンク先で確認）"
-    },
-    {
       "title": "日経平均は底打ち？好決算銘柄をスクリーニング - SBI証券",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01U2JmUHRFbHJuNFI0RkZQT2x6WGFkazB2M1FlbXpUVXdXUWxlemtJZ010TTZUczZEWFJGckRmbXl3WE9LNU9wNkFSM2tCNGtMNkxreVd3RWNXR19VcWQ2WmZQazRaYVp3azJvYWVOWGJFa3dZY3dVLUxxX3lsMlU?oc=5",
       "published": "Fri, 31 Jul 2026 07:00:00 GMT",
+      "source": "Google News RSS（記事の配信元はリンク先で確認）"
+    },
+    {
+      "title": "来週（12/21～25）の日経平均株価の予想レンジは、5万8000～6万3000円！ クリスマス休暇で売買高が減る中、内需関連株や出遅れ感の強い銘柄などに注目 - ダイヤモンド・オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02N2Y0eC04MFZGaXhGWkFXQWVpOXZ4ekhLT294Skg3aEpQNVVIMzRVckRxam1EY3N3cFV2cThyNGlkYnhqLWhPX29oNHNjMEE4cEg4?oc=5",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
@@ -150,7 +150,7 @@
     {
       "title": "日本株の転換点は10月末から11月上旬か ハイテク決算・日米MPM・米中間選挙がカタリスト 野村證券ストラテジストが解説 - 野村證券",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83LTJRUHM1TzAzT3VVNEp0MGFwRV9oTVR0bkpyV2RUNHBJMGJoMmcxRDdjNGxGOVlKaDJqRFVwVHV2R1JQS3c2RWNNMTdNamhKYzVXTmhjTzNiZkN4MXlF?oc=5",
-      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "published": "Fri, 16 Oct 2026 06:21:10 GMT",
       "source": "Google News RSS（記事の配信元はリンク先で確認）"
     },
     {
